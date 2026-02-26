@@ -1,0 +1,168 @@
+.facility-bar{
+    background:#0f4d4d;
+    color:white;
+    font-weight:500;
+    letter-spacing:0.5px;
+}
+
+.facility-item{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:10px 20px;
+}
+
+.star{
+    color:#f4b400;
+    font-size:18px;
+}
+.facility-card{
+border-radius:20px;
+padding:40px 30px;
+transition:0.3s ease;
+background:#fff;
+border:1px solid #f1f1f1;
+}
+
+.facility-card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+
+
+.highlight-card i{
+color:#ffd700;
+}
+
+.facility-icon{
+font-size:40px;
+margin-bottom:20px;
+color:#c59d5f;
+}
+
+.section-title span{
+letter-spacing:3px;
+font-size:14px;
+color:#c59d5f;
+}
+.menu-item{
+display:flex;
+align-items:center;
+margin-bottom:25px;
+}
+
+.menu-img{
+width:70px;
+height:70px;
+border-radius:12px;
+object-fit:cover;
+margin-right:15px;
+}
+
+.menu-content{
+flex:1;
+}
+
+.menu-title{
+display:flex;
+align-items:center;
+font-weight:600;
+font-size:18px;
+}
+
+.menu-line{
+flex:1;
+border-bottom:1px dashed #999;
+margin:0 10px;
+}
+
+.price{
+font-weight:bold;
+}
+
+.menu-desc{
+font-size:14px;
+color:gray;
+}
+
+.badge-tag{
+font-size:10px;
+margin-left:10px;
+}
+.review-card{
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:30px;
+    background:#fff;
+    height:100%;
+}
+
+.star{
+    color:#f4a261;
+    font-size:18px;
+}
+
+.guest-img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.review-title{
+    font-family: serif;
+    font-weight:600;
+}
+
+.section-title{
+    font-family: serif;
+    font-weight:600;
+}
+/* Footer base tweaks */
+footer {
+  font-size: 14px;
+}
+
+/* Links hover */
+footer a:hover {
+  color: #fff !important;
+}
+
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
